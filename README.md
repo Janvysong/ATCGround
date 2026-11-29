@@ -1,6 +1,6 @@
-# ATCCaps
+# ATCGround
 
-ATCCaps adds operational summaries and time-aligned aircraft call-sign
+ATCGround adds operational summaries and time-aligned aircraft call-sign
 annotations to air traffic control communications from ATCO2.
 
 Dataset downloads, licensing terms, and instructions for using the
